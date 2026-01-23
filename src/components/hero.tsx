@@ -1,11 +1,10 @@
 "use client";
 import { Facebook, Github, Linkedin, Mail } from "lucide-react";
-import React from "react";
 
 const Hero = () => {
   return (
-    <section className="min-h-screen flex items-center justify-center bg-gradient-to-br from-slate-50 to-slate-200 relative overflow-hidden">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 md:mt-0 lg:mt-0 mt-2 relative z-10 w-full">
+    <section className="min-h-screen flex items-center justify-center bg-gradient-to-br from-slate-50 to-slate-200 lg:pt-5 relative overflow-hidden">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 md:mt-0 lg:mt-0 relative z-10 w-full">
         <div className="text-center max-w-5xl mx-auto">
           <img
             className="w-32 h-32 sm:w-40 sm:h-40 md:w-48 md:h-48 rounded-full object-cover border-2 border-slate-800 shadow-lg mx-auto mb-6 sm:mb-8"

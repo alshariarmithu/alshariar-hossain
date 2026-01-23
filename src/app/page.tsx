@@ -1,5 +1,5 @@
 "use client";
-import React, { useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 import HeroSection from "@/components/hero";
 import About from "@/components/about";
 import EducationTimeline from "@/components/timeline";
@@ -21,7 +21,7 @@ export default function Home() {
           }
         });
       },
-      { threshold: 0.6 }
+      { threshold: 0.6 },
     );
 
     sections.forEach((section) => observer.observe(section));
