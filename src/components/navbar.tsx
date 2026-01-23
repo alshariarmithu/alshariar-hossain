@@ -18,6 +18,7 @@ const Navbar: React.FC<NavbarProps> = ({ activeSection, setActiveSection }) => {
     if (section) {
       section.scrollIntoView({ behavior: "smooth" });
     }
+    setActiveSection(item);
     setIsMenuOpen(false);
   };
 
